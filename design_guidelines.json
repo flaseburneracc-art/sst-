@@ -1,0 +1,118 @@
+{
+  "project_name": "omr",
+  "theme": "Nature/Cold Water - 'Frosted but not laid back'",
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "strategy": "Energetic, 'bubbly' but premium display font for headlines paired with a clean, readable sans-serif for body text. Headings must use tight letter spacing. Implement line-by-line masked reveals using Framer Motion to deliver catchy hooks dynamically."
+  },
+  "colors": {
+    "dark": {
+      "background": "#0A1118",
+      "surface": "#121C26",
+      "primary": "#00E5FF",
+      "secondary": "#FF3B30",
+      "text": "#F0F8FF",
+      "glass": "bg-white/5 backdrop-blur-2xl border border-white/10"
+    },
+    "light": {
+      "background": "#F0F8FF",
+      "surface": "#FFFFFF",
+      "primary": "#0055FF",
+      "secondary": "#FF5500",
+      "text": "#0A1118",
+      "glass": "bg-white/60 backdrop-blur-2xl border border-black/5"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "Use the 'Crystal' Apple variant. Backdrop blur must be xl or 2xl. Ensure borders are delicate (1px solid white/10 or black/5). Apply backdrop-saturate-150 to make background aquatic gradients pop. CRITICAL: DO NOT use complete transparent background in header or overlays.",
+    "bubbly_text": "Apply font-black weight to Outfit for major headings. Use text shadow or subtle text-stroke in hero sections to enhance the 'bubbly' but premium feel without looking childish.",
+    "parallax_3d": "Implement Framer Motion for floating bottles and liquid elements in the hero section. Objects should drift slightly on scroll.",
+    "marquee": "Slow editorial marquee for brand manifestos. Large outline text tracking across the background.",
+    "gradients": "Avoid flat backgrounds. Use subtle, slow-moving mesh gradients in cyan and deep blue in the background behind glass components to simulate underwater lighting."
+  },
+  "components": {
+    "hero": "Kinetic hero. Split layout or center stack. Line-by-line masked text reveal for catchy hooks. Floating 3D-like bottle image with splash.",
+    "catalog": "6-product grid (Still, Sparkling, Flavored, Glass Bottles). Glass cards with hover-lift. Quick add-to-cart buttons.",
+    "cart_drawer": "Shadcn Sheet component. Frosted glass overlay. Displays selected products, subtotal, and Stripe test checkout button.",
+    "auth": "Login/Logout using Shadcn Dialog/Sheet or a dedicated route with frosted glass cards.",
+    "settings_panel": "Dropdown or Drawer for Theme (Dark/Light), Language (Translation API or mock), and Motion preferences (Reduced motion toggle).",
+    "manifesto": "Numbered chapters. Vertical scroll timeline with sticky scroll effects.",
+    "marquee": "React fast marquee. Smooth, slow-moving editorial ribbon.",
+    "footer": "Generous spacing (py-24). Contains hyperlinks and a massive stylized 'OMR' logo."
+  },
+  "grids_layouts": {
+    "strategy": "Bento Grid protocol for catalog and manifesto. Asymmetrical spacing. Use generous padding (p-12, p-16) to let the glass elements breathe.",
+    "mobile_first": true
+  },
+  "motion": {
+    "scroll": "Lenis smooth scrolling (MANDATORY). Adds weight and premium feel.",
+    "reveal": "Staggered entrance animations. Masked line-by-line text reveals on scroll.",
+    "micro": "Hover states on all buttons and glass cards. Buttons should scale slightly or emit a subtle glow."
+  },
+  "accessibility": {
+    "contrast": "Ensure text inside glass cards meets 4.5:1 ratio against the blurred background. Use text shadows if necessary.",
+    "motion": "Respect prefers-reduced-motion. Tie this into the user settings panel.",
+    "testing": "All interactive elements MUST include data-testid attribute (e.g., data-testid='cart-checkout-button')."
+  },
+  "image_urls": {
+    "hero_bottle": {
+      "url": "https://images.unsplash.com/photo-1637905351378-67232a5f0c9b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHw0fHxwcmVtaXVtJTIwbWluZXJhbCUyMHdhdGVyJTIwZ2xhc3MlMjBib3R0bGV8ZW58MHx8fHwxNzg3NjM5NzA2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Bottle of water with splash. Use for main kinetic hero."
+    },
+    "catalog_still": {
+      "url": "https://images.unsplash.com/photo-1639256150782-ecdb00b01e84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwzfHxwcmVtaXVtJTIwbWluZXJhbCUyMHdhdGVyJTIwZ2xhc3MlMjBib3R0bGV8ZW58MHx8fHwxNzg3NjM5NzA2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Clean bottle for Still water product card."
+    },
+    "catalog_sparkling": {
+      "url": "https://images.pexels.com/photos/7506460/pexels-photo-7506460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Sparkling water bottles array for product grid."
+    },
+    "catalog_premium": {
+      "url": "https://images.pexels.com/photos/20058265/pexels-photo-20058265.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Premium Pellegrino in wood box for premium product variants."
+    },
+    "background_texture_1": {
+      "url": "https://images.pexels.com/photos/1582043/pexels-photo-1582043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Water stream in motion for abstract backgrounds under glass."
+    },
+    "background_texture_2": {
+      "url": "https://images.pexels.com/photos/591463/pexels-photo-591463.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Macro water droplets for manifesto or settings background."
+    },
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1521024221340-efe7d7fa239b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHxnbGFjaWVyJTIwaWNlJTIwbmF0dXJlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3ODc2Mzk3MDZ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Glacier ice nature for immersive parallax background."
+    }
+  },
+  "instructions_to_main_agent": [
+    "DO NOT use raw transparent backgrounds on the nav/header. Always use glassmorphism to ensure text legibility.",
+    "Ensure dark/light mode functionality is fully working using Tailwind 'dark' class.",
+    "Build the translation feature visually via a dropdown, mocking the API if necessary, but visually integrating it into the settings panel.",
+    "Implement Stripe test checkout button in the cart drawer.",
+    "Use framer-motion heavily for the masked text reveals in the hero section.",
+    "Respect the 'frosted but not laid back' vibe. Use the specified fonts (Outfit + Manrope) and keep colors energetic (cyan vs coral).",
+    "All components should be written for .js/.jsx, standard React setup."
+  ],
+  "universal_guidelines_for_main_agent": [
+    "Avoid generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition (e.g., transition: all).",
+    "You MUST NOT center align the app container (.App { text-align: center; }).",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "All interactive elements MUST include data-testid attribute.",
+    "Use sonner for toasts, located in /app/src/components/ui/sonner.js (or .tsx if Shadcn defaults to it, but adapt for standard JS if needed)."
+  ],
+  "3d_libraries_and_steps": {
+    "libraries": [
+      "framer-motion",
+      "lenis",
+      "react-fast-marquee"
+    ],
+    "recommendation": "Use framer-motion for 3D parallax and floating elements. Animate the 'hero_bottle' to float on scroll. Use lenis for buttery smooth scrolling to achieve the Awwwards SOTD feel."
+  }
+}
